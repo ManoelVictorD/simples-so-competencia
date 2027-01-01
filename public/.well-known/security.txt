@@ -1,0 +1,4 @@
+Contact: https://github.com/ManoelVictorD/simples-so-competencia/security/advisories/new
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: pt-BR, en
+Canonical: https://manoelvictord.github.io/simples-so-competencia/.well-known/security.txt

@@ -1,0 +1,59 @@
+{
+  "name": "Simples Só Competência",
+  "short_name": "Só Competência",
+  "description": "SaaS multi-empresa da virada do Simples: recebível de 2026 na apuração de dezembro, DAS de 20/01/2027 projetado com a alíquota real e fluxo de 2027 por competência.",
+  "lang": "pt-BR",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f7f3e8",
+  "theme_color": "#123524",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver o livro de recebíveis",
+      "short_name": "Livro",
+      "url": "../#recebiveis-titulo"
+    },
+    {
+      "name": "Conferir a virada",
+      "short_name": "Virada",
+      "url": "../#form-perfil"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/simples-desktop.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Livro de recebíveis no computador"
+    },
+    {
+      "src": "screenshots/simples-mobile.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Livro de recebíveis no celular"
+    }
+  ]
+}

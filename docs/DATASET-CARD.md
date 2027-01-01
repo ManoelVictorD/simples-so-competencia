@@ -1,0 +1,3 @@
+# Dataset card: Simples Só Competência
+
+Dados de referência: regra da virada do regime de caixa para o de competência no Simples, com fim do caixa em 01/01/2027, apuração de dezembro de 2026 recebendo o valor a receber de operação de 2026 e DAS em 20/01/2027. Fonte: LC 214/2025, art. 517, e Resolução CGSN 196/2026, repercutidos de 25 a 29/12/2026 e conferidos em 31/12/2026. Validade do recorte até 28/02/2027, com gate de frescor que falha ao vencer. Empresas e valores da demonstração são fictícios e declarados. Alíquota efetiva não faz parte do dataset: quem usa informa a sua, e sem ela o DAS projetado é null.

@@ -1,0 +1,29 @@
+{
+  "name": "simples-so-competencia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SaaS multi-empresa da virada do Simples: recebível de 2026 na apuração de dezembro, DAS de 20/01/2027 projetado com a alíquota real e fluxo de 2027 por competência.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "design-lint": "node scripts/design-lint.mjs",
+    "start": "node src/server.mjs",
+    "test": "node --test tests/competencia.test.js tests/servidor.test.js tests/rede-inventario.test.js tests/regressao-cls-fonte-vazia.test.js",
+    "test:coverage": "node --experimental-test-coverage --test-coverage-lines=96 --test-coverage-branches=88 --test-coverage-functions=97 --test tests/competencia.test.js tests/servidor.test.js tests/rede-inventario.test.js tests/regressao-cls-fonte-vazia.test.js",
+    "lint": "node scripts/lint.mjs",
+    "fuzz": "node scripts/fuzz.mjs",
+    "mutation": "node scripts/mutation-check.mjs",
+    "perf-budget": "node scripts/perf-budget.mjs",
+    "check:frescor": "node scripts/check-frescor.mjs",
+    "format-check": "node scripts/format-check.mjs",
+    "qa:visual": "node scripts/qa-visual.mjs",
+    "build": "node scripts/build.mjs",
+    "typecheck": "node scripts/typecheck.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.1"
+  }
+}

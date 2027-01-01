@@ -1,0 +1,469 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Simples Só Competência",
+    "version": "1.0.0",
+    "description": "SaaS multi-empresa da virada do Simples: recebível de 2026 na apuração de dezembro, DAS de 20/01/2027 projetado com a alíquota real e fluxo de 2027 por competência."
+  },
+  "paths": {
+    "/api/saude": {
+      "get": {
+        "summary": "GET /api/saude do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/mapa": {
+      "get": {
+        "summary": "GET /api/mapa do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/obrigacoes": {
+      "get": {
+        "summary": "GET /api/obrigacoes do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/recebiveis": {
+      "get": {
+        "summary": "GET /api/recebiveis do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST /api/recebiveis do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/recebiveis/importar": {
+      "post": {
+        "summary": "POST /api/recebiveis/importar do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/recebiveis/{id}": {
+      "delete": {
+        "summary": "DELETE /api/recebiveis/{id} do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/itens": {
+      "post": {
+        "summary": "POST /api/itens do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/tarefas": {
+      "get": {
+        "summary": "GET /api/tarefas do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST /api/tarefas do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/tarefas/{id}": {
+      "patch": {
+        "summary": "PATCH /api/tarefas/{id} do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      },
+      "delete": {
+        "summary": "DELETE /api/tarefas/{id} do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/trilha": {
+      "get": {
+        "summary": "GET /api/trilha do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/exportar": {
+      "get": {
+        "summary": "GET /api/exportar do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    },
+    "/api/tenant": {
+      "delete": {
+        "summary": "DELETE /api/tenant do Simples Só Competência",
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "400": {
+            "description": "entrada invalida"
+          },
+          "401": {
+            "description": "sem tenant valido"
+          },
+          "403": {
+            "description": "papel sem escrita"
+          },
+          "404": {
+            "description": "fora do tenant ou rota inexistente"
+          },
+          "409": {
+            "description": "duplicada"
+          },
+          "412": {
+            "description": "If-Match divergente"
+          },
+          "429": {
+            "description": "limite de requisicoes"
+          }
+        }
+      }
+    }
+  }
+}

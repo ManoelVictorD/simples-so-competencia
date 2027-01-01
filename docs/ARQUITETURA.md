@@ -1,0 +1,3 @@
+# Arquitetura: Simples Só Competência
+
+Núcleo puro em `src/lib/competencia.js` (fonte, anexos, formas de venda, cenários, frentes, classificação de recebível, resumo da transição, fluxo de 2027, importação CSV, tarefas, trilha e exportações), compartilhado entre a interface (`src/main.js`) e o servidor multi-empresa (`src/server.mjs`, Node puro, sem dependência de runtime). Dinheiro sempre em centavos inteiros. Cada tenant guarda itens, recebíveis, tarefas e trilha isolados; acesso cruzado responde 404. Autenticação por cabeçalhos é demonstração declarada; produção pede OIDC na borda mantendo o isolamento. Decisões em `docs/adr/0001-registro-de-decisoes.md`.

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simples Só Competência: o recebível de 2026 na apuração de dezembro</title>
+<meta name="description" content="Fim do regime de caixa no Simples em 01/01/2027: separe o recebível de 2026 que entra na apuração de dezembro, projete o DAS de 20/01/2027 e monte o fluxo de 2027 por competência.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#123524">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simples Só Competência: o recebível de 2026 na apuração de dezembro">
+<meta property="og:description" content="Regime de caixa acaba em 01/01/2027. Valor a receber de operação de 2026 entra na apuração de dezembro, com DAS em 20/01/2027. LC 214/2025, art. 517, e Resolução CGSN 196/2026.">
+<meta property="og:url" content="https://manoelvictord.github.io/simples-so-competencia/">
+<meta property="og:image" content="https://manoelvictord.github.io/simples-so-competencia/public/screenshots/simples-desktop.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Simples Só Competência","url":"https://manoelvictord.github.io/simples-so-competencia/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"pt-BR","description":"Transição do Simples Nacional do regime de caixa para o de competência: recebíveis de 2026 na apuração de dezembro, DAS projetado e fluxo de 2027.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+</script>
+<link rel="manifest" href="public/manifest.webmanifest">
+<link rel="icon" href="public/icons/icon-192.png">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<a class="pular" href="#conteúdo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-inner">
+    <p class="coord">Fechamento do Simples · virada de regime · 01/01/2027</p>
+    <h1>Simples só <span>competência</span></h1>
+    <p class="subtitulo">O regime de caixa acaba em 01/01/2027. Quem vendia parcelado e pagava DAS sobre o que entrava agora inclui em dezembro de 2026 tudo que ainda não recebeu, e em 2027 o imposto nasce no faturamento, antes do dinheiro.</p>
+    <p class="aviso-lei" role="note"><strong>Virada registrada.</strong> Recebível de operação de 2026 entra na apuração de dezembro de 2026, com DAS vencendo em 20/01/2027. Fonte: LC 214/2025, art. 517, e Resolução CGSN 196/2026, conferidos em 31/12/2026.</p>
+    <dl class="faixa-numeros" aria-label="Números da virada no exemplo">
+      <div><dt>Entra em dezembro (exemplo)</dt><dd id="faixa-entra">R$ 57.480,40</dd></div>
+      <div><dt>DAS vence em</dt><dd>20/01/2027</dd></div>
+      <div><dt>Regime de caixa acaba</dt><dd>01/01/2027</dd></div>
+    </dl>
+  </div>
+</header>
+<main id="conteúdo" class="grade">
+  <aside class="bussola" aria-labelledby="cenario-titulo">
+    <h2 id="cenario-titulo">Como a empresa apurava</h2>
+    <div id="cenarios" class="cenarios" role="radiogroup" aria-label="Como a empresa apurava"></div>
+    <section class="fonte" aria-labelledby="fonte-titulo">
+      <h3 id="fonte-titulo">Fonte, data e limite</h3>
+      <p id="fonte-texto">LC 214/2025, art. 517, e Resolução CGSN 196/2026, repercutidos de 25 a 29/12/2026 e conferidos em 31/12/2026. Recorte válido para revisão até 28/02/2027, com gate que falha ao vencer. A alíquota efetiva nunca é inventada: sem a sua, o DAS projetado fica não publicado. Isto não é parecer contábil.</p>
+    </section>
+    <section aria-labelledby="alerta-titulo">
+      <h3 id="alerta-titulo">Alerta da virada</h3>
+      <div id="alertas-transicao" aria-live="polite"><p class="sem-alerta">Confira o prazo do DAS de 20/01/2027 no painel ao lado.</p></div>
+    </section>
+  </aside>
+  <div class="mapa">
+    <section aria-labelledby="perfil-titulo" class="painel">
+      <h2 id="perfil-titulo">Anexo e forma de venda</h2>
+      <form id="form-perfil">
+        <div class="duas-colunas">
+          <label>Anexo do Simples
+            <select id="setor"></select>
+          </label>
+          <label>Forma de venda predominante
+            <select id="uso"></select>
+          </label>
+        </div>
+        <fieldset>
+          <legend>O que aperta o caixa na virada</legend>
+          <label class="caixa"><input type="checkbox" id="dadosSensiveis"> Prazo longo para receber</label>
+          <label class="caixa"><input type="checkbox" id="decideSobrePessoas"> Inadimplência relevante</label>
+          <label class="caixa"><input type="checkbox" id="atendePublico"> Muitas empresas na carteira</label>
+          <label class="caixa"><input type="checkbox" id="fornecedorExterno"> Depende de cartão ou antecipação</label>
+        </fieldset>
+        <button type="submit" class="botao botao-forte">Conferir a virada</button>
+        <p class="estado" id="estado-perfil" role="status"></p>
+      </form>
+    </section>
+    <section aria-labelledby="resultado-titulo" class="painel">
+      <h2 id="resultado-titulo">A regra da virada para este perfil</h2>
+      <p class="carregando" id="carregando-obrigacoes" role="status" hidden>Conferindo a virada a partir da fonte registrada...</p>
+      <div class="cartoes" id="cartoes" aria-live="polite"></div>
+      <p class="muda" id="o-que-muda"></p>
+    </section>
+    <section aria-labelledby="recebiveis-titulo" class="painel painel-livro">
+      <h2 id="recebiveis-titulo">Livro de recebíveis da transição</h2>
+      <p class="explica">Empresas e valores de exemplo, fictícios. Troque pelos títulos reais da carteira: cada linha é classificada entre entra em dezembro, já recebido em 2026, competência de 2027 e fora da apuração.</p>
+      <div class="resumo-livro" id="resumo-livro" aria-live="polite"></div>
+      <form id="form-aliquota" class="form-aliquota">
+        <label>Alíquota efetiva da empresa em % (da apuração real)
+          <input id="aliquota" type="number" min="0" max="100" step="0.01" inputmode="decimal" placeholder="Ex.: 8,5" aria-describedby="estado-aliquota">
+        </label>
+        <button type="submit" class="botao">Projetar o DAS de dezembro</button>
+        <p class="estado" id="estado-aliquota" role="status"></p>
+      </form>
+      <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Livro de recebíveis com rolagem horizontal">
+        <table class="tabela-livro">
+          <caption>Uma linha por título. A classe decide se o valor entra na apuração de dezembro de 2026.</caption>
+          <thead><tr><th scope="col">Empresa e título</th><th scope="col">Valor</th><th scope="col">Emissão</th><th scope="col">Recebimento previsto</th><th scope="col">Classe na virada</th><th scope="col">Ação</th></tr></thead>
+          <tbody id="corpo-recebiveis"></tbody>
+        </table>
+      </div>
+      <p class="vazio" id="vazio-recebiveis" hidden>Nenhum recebível no livro. Adicione um título ou importe o CSV da carteira.</p>
+      <form id="form-recebivel">
+        <h3>Adicionar título</h3>
+        <div class="grade-form">
+          <label>Empresa <input id="rec-empresa" required maxlength="80" placeholder="Ex.: Loja Exemplo ME"></label>
+          <label>Descrição <input id="rec-descricao" required maxlength="140" placeholder="Ex.: venda parcelada de dezembro"></label>
+          <label>Valor em reais <input id="rec-valor" required type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Ex.: 12500,00"></label>
+          <label>Emissão (competência) <input id="rec-emissao" required type="date" value="2026-12-10"></label>
+          <label>Recebimento previsto <input id="rec-recebimento" required type="date" value="2027-02-10"></label>
+          <label>Situação
+            <select id="rec-situacao">
+              <option value="a-receber">A receber</option>
+              <option value="recebido">Já recebido</option>
+              <option value="inadimplente">Inadimplente</option>
+              <option value="cancelado">Cancelado</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit" class="botao botao-forte">Adicionar ao livro</button>
+        <p class="estado" id="estado-recebivel" role="status"></p>
+      </form>
+      <form id="form-importar">
+        <h3>Importar CSV da carteira</h3>
+        <label>Uma linha por título: empresa; descricao; valor; emissao; recebimento; situacao
+          <textarea id="csv-texto" rows="4" placeholder="Loja Exemplo ME;Venda parcelada;12500,00;2026-12-10;2027-02-10;a-receber"></textarea>
+        </label>
+        <button type="submit" class="botao">Importar títulos</button>
+        <p class="estado" id="estado-importar" role="status"></p>
+      </form>
+      <div class="acoes">
+        <button type="button" class="botao" id="exportar-recebiveis">Exportar livro em CSV</button>
+        <button type="button" class="botao" id="restaurar-exemplo">Restaurar exemplo</button>
+      </div>
+    </section>
+    <section aria-labelledby="fluxo-titulo" class="painel">
+      <h2 id="fluxo-titulo">Fluxo de 2027: competência contra recebimento</h2>
+      <p class="explica">Mês a mês, o faturamento que gera DAS comparado ao dinheiro que deve entrar. Aperto positivo é imposto nascendo antes do recebimento.</p>
+      <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Fluxo de 2027 com rolagem horizontal">
+        <table class="tabela-fluxo">
+          <caption>Competência e recebimento previsto de 2027, a partir do livro acima.</caption>
+          <thead><tr><th scope="col">Mês</th><th scope="col">Competência</th><th scope="col">Recebimento previsto</th><th scope="col">Aperto do mês</th></tr></thead>
+          <tbody id="corpo-fluxo"></tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-labelledby="obrigacoes-titulo" class="painel">
+      <h2 id="obrigacoes-titulo">Conferências da virada</h2>
+      <p class="explica">Cada conferência tem fonte, data e responsável sugerido, para dezembro fechar sem receita faltando nem duplicada.</p>
+      <div class="resumo" id="resumo" aria-live="polite"></div>
+      <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Conferências da virada com rolagem horizontal">
+        <table>
+          <caption>Uma linha por conferência da virada. Data de revisão programada aparece marcada.</caption>
+          <thead><tr><th scope="col">Conferência</th><th scope="col">Relevância</th><th scope="col">Revisar até</th><th scope="col">Responsável sugerido</th><th scope="col">Ação</th><th scope="col">Virar tarefa</th></tr></thead>
+          <tbody id="corpo-obrigacoes"></tbody>
+        </table>
+      </div>
+      <p class="vazio" id="vazio-obrigacoes" hidden>Nenhuma conferência derivada ainda. Confira a virada acima.</p>
+      <div class="acoes">
+        <button type="button" class="botao" id="exportar-csv">Exportar conferências em CSV</button>
+        <button type="button" class="botao" id="exportar-json">Exportar prova em JSON</button>
+      </div>
+    </section>
+    <section aria-labelledby="tarefas-titulo" class="painel">
+      <h2 id="tarefas-titulo">Tarefas da carteira de demonstração</h2>
+      <p class="explica">Na demonstração pública as tarefas ficam neste navegador, sem dado real. No servidor multi-empresa elas vivem isoladas por escritório, com papéis e trilha encadeada por hash.</p>
+      <div id="alertas" aria-live="polite"></div>
+      <ul class="tarefas" id="lista-tarefas"></ul>
+      <p class="vazio" id="vazio-tarefas">Nenhuma tarefa ainda. Transforme uma conferência acima em tarefa.</p>
+      <form id="form-tarefa">
+        <label>Título da tarefa <input id="tarefa-título" required minlength="4" maxlength="180" placeholder="Ex.: levantar recebíveis de 2026" aria-describedby="estado-tarefa"></label>
+        <label>Prazo <input id="tarefa-prazo" type="date" required value="2027-01-20" aria-describedby="estado-tarefa"></label>
+        <label>Responsável <input id="tarefa-responsável" maxlength="80" placeholder="Nome ou área"></label>
+        <button type="submit" class="botao botao-forte">Adicionar tarefa</button>
+        <p class="estado" id="estado-tarefa" role="status"></p>
+      </form>
+    </section>
+    <section aria-labelledby="trilha-titulo" class="painel">
+      <h2 id="trilha-titulo">Trilha de prova</h2>
+      <ol class="trilha" id="lista-trilha"></ol>
+      <p class="vazio" id="vazio-trilha" hidden>A trilha nasce com a primeira ação registrada.</p>
+    </section>
+  </div>
+</main>
+<footer class="rodape">
+  <p>Simples Só Competência, código aberto MIT. Conferência da virada de regime: não é parecer contábil e não substitui a apuração oficial nem a orientação do contador da empresa. Fonte: LC 214/2025, art. 517, e Resolução CGSN 196/2026, conferidos em 31/12/2026.</p>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
