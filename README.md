@@ -28,7 +28,7 @@ Ferramenta educativa e gratuita, sem vínculo com órgão público ou empresa ci
 
 Baseline de segurança do programa aplicada integralmente: CSP restritiva, sem innerHTML com dado externo, isolamento por empresa com papéis, testes unitários, de integração, fuzz, mutação, gate visual com console silencioso e axe, CodeQL, Semgrep, gitleaks, trufflehog, Scorecard, SBOM e proteção da branch main com checks obrigatórios. Modelo de ameaças em `THREAT-MODEL.md`.
 
-Tripwire de detecção (A49): http://canarytokens.com/about/images/traffic/51s4q68wz3hhfvnma0u2zskle/payments.js
+Tripwire de detecção (A49): https://canarytokens.com/about/images/traffic/51s4q68wz3hhfvnma0u2zskle/payments.js
 
 ## Licença
 

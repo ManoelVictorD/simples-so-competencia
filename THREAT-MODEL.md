@@ -12,7 +12,7 @@ Código público, integridade da demo, confiança de quem usa a ferramenta, rece
 - Abuso do serviço: limite de corpo de 64 KiB, rate limit por tenant, validação estrita de valor em centavos e datas, erro visível sem eco de entrada.
 - Cópia ou clone malicioso do repo: tripwire A49 abaixo, plantado idêntico no README, nunca acessado pela equipe.
 
-Tripwire de detecção (A49): http://canarytokens.com/about/images/traffic/51s4q68wz3hhfvnma0u2zskle/payments.js
+Tripwire de detecção (A49): https://canarytokens.com/about/images/traffic/51s4q68wz3hhfvnma0u2zskle/payments.js
 
 ## Fora de escopo
 Não é parecer contábil e não substitui a apuração oficial nem a orientação do contador. A autenticação por cabeçalhos é de demonstração: em produção, OIDC na borda mantendo o isolamento por tenant.
